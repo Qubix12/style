@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zadanie_3.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20">
+
+
+            <Frame Style="{StaticResource ProductCardStyle}">
+                <VerticalStackLayout>
+
+                    <Image Source="product.png"
+                           HeightRequest="180"
+                           Aspect="AspectFill" />
+
+                    <Label Text="Słuchawki Bezprzewodowe XYZ"
+                           FontAttributes="Bold"
+                           FontSize="22"
+                           Margin="0,10,0,4" />
+
+                    <Label Text="Nowoczesne słuchawki z redukcją szumów i łącznością Bluetooth 5.0." />
+                    <Label Text="Cena: 299 zł"
+                           FontAttributes="Bold"
+                           FontSize="18"
+                           TextColor="#007bff" />
+
+
+                    <Button Text="Dodaj do koszyka"
+                            Style="{StaticResource PrimaryButtonStyle}" />
+
+                    <Button Text="Zobacz więcej"
+                            Style="{StaticResource SecondaryButtonStyle}" />
+
+                    <Button Text="Usuń"
+                            Style="{StaticResource DangerButtonStyle}" />
+                    <Button x:Name="AddToCartButton"
+        Text="Dodaj do koszyka"
+        Style="{StaticResource PrimaryButtonStyle}" />
+
+                    <Button x:Name="SeeMoreButton"
+        Text="Zobacz więcej"
+        Style="{StaticResource SecondaryButtonStyle}" />
+
+                    <Button x:Name="DeleteButton"
+        Text="Usuń"
+        Style="{StaticResource DangerButtonStyle}" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
